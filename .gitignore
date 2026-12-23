@@ -1,0 +1,4 @@
+git status
+git add .
+git commit -m "Add FastAPI analytics, ML forecast, and Gemini insights"
+git push
